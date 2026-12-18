@@ -1,1 +1,1 @@
-# honours_project
+# Statistics Honours Project
